@@ -1,0 +1,13 @@
+import './frontend/user-app-component.js';
+import './frontend/user-form-component.js';
+import './frontend/user-list-component.js';
+import './frontend/toast-notification.js';
+import './frontend/confirm-dialog.js';
+import './frontend/login-component.js';
+import './frontend/register-component.js';
+import './frontend/root-app.js';
+import './frontend/universidades-app-component.js';
+import './frontend/universidad-form.js';
+import './frontend/universidad-list.js';
+import './frontend/universidad-detail.js';
+import './frontend/auth-store.js';

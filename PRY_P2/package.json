@@ -1,0 +1,25 @@
+{
+  "name": "pry_p2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "server": "node backend/index.js",
+    "backend": "npm --prefix backend run start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "lit": "^3.3.1",
+    "mssql": "^9.2.3",
+    "vite": "^7.3.0"
+  }
+}
